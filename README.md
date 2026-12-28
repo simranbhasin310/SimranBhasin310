@@ -134,10 +134,11 @@ Analyzed 45,211 bank marketing campaign records using Tableau to evaluate custom
   </a>
 </p>
 
-## ✨ Quote I Believe In
+## 💡 Quote I Believe In
 
-> "Without data, you're just another person with an opinion."
-> — W. Edwards Deming
+> "Great things are done by a series of small things brought together."
+>
+> — Vincent van Gogh
 
 ## ⚡ Fun Fact
 
