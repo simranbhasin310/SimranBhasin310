@@ -120,11 +120,19 @@ Analyzed 45,211 bank marketing campaign records using Tableau to evaluate custom
 - Enhancing data storytelling and analytical problem-solving skills.
 - Preparing for Data Analyst and Entry-Level Data Science opportunities.
 
-## 🌐 Connect With Me
+## 🤝 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310
-- 📧 Email: simranbhasin310@gmail.com
-- 🌍 Portfolio: https://simranbhasin310.github.io
+<p align="left">
+  <a href="https://www.linkedin.com/in/simranbhasin310/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/simranbhasin310" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://my-portfolio-ten-alpha-98.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=vercel" />
+  </a>
+</p>
 
 ## ✨ Quote I Believe In
 
