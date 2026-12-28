@@ -6,15 +6,17 @@ BCA Graduate | Python • SQL • Excel • Tableau • Power BI
 
 **Open to Data Analyst and Entry-Level Data Science Opportunities**
 
-## 🚀 About Me
+ ## About Me
 
-- 🎓 BCA Graduate from Maharishi Dayanand University(2022).
-- 📊 Completed professional courses in Data Analytics and AI & Machine Learning (Data Science).
-- 💼 Gained practical experience through Data Analytics and Machine Learning internships.
-- 🐍 Working with Python, SQL, Excel, Tableau, Power BI and Machine Learning.
-- 📈 Experienced in data cleaning, exploratory data analysis, dashboard development and predictive modelling.
-- 💡 Interested in transforming raw data into meaningful insights and solving real-world business problems.
-- 🎯 Currently seeking opportunities as a Data Analyst, Junior Data Analyst or entry-level Data Science professional.
+I am a BCA graduate with a strong interest in Data Analytics, Business Intelligence, and Machine Learning. I enjoy working with data to identify patterns, generate meaningful insights, and support data-driven decision-making.
+
+- BCA Graduate from Maharishi Dayanand University (2022).
+- Completed professional courses in Data Analytics and AI & Machine Learning (Data Science).
+- Gained practical experience through Data Analytics and Machine Learning internships.
+- Hands-on experience with Python, SQL, Excel, Tableau, and Power BI.
+- Knowledge of data cleaning, exploratory data analysis, data visualization, and predictive modelling.
+- Worked on analytical and machine learning projects using real-world datasets.
+- Actively seeking opportunities in Data Analytics and entry-level Data Science roles.
 
 ## 🛠️ Tech Stack
 
