@@ -1,5 +1,10 @@
-# Hi there, I'm Simran Bhasin 👋
-### Aspiring Data Analyst | Data Science & Machine Learning | Open to Work
+# Simran Bhasin
+
+### Data Analyst | Data Science & Machine Learning
+
+BCA Graduate | Python • SQL • Excel • Tableau • Power BI
+
+**Open to Data Analyst and Entry-Level Data Science Opportunities**
 
 ## 🚀 About Me
 
