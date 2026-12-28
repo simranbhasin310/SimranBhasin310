@@ -64,7 +64,9 @@ Interactive Power BI dashboard analyzing employee attrition, workforce demograph
 
 ### 📊 Business Sales Performance Analytics
 Performed Exploratory Data Analysis (EDA) on a business sales dataset using Python to identify sales trends, analyze profitability, and generate actionable business insights.
-**Tools:** Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
+
+**Tools:** Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook.
+
 🔗 **Project Repo:** [FUTURE_DS_01](https://github.com/simranbhasin310/FUTURE_DS_01)
 
 ## 🎯 Current Focus
