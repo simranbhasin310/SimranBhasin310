@@ -64,12 +64,24 @@ Built a Machine Learning classification model to predict passenger survival usin
 🔗 **Project Repo:** [Titanic Survival Prediction](https://github.com/simranbhasin310/Titanic-survival-prediction)
 
 ### 🎬 Netflix TV Shows Analysis
-Exploratory Data Analysis on the Netflix TV Shows dataset using Python — uncovering content trends, ratings, and distribution patterns.
-🔗 Project Repo: https://github.com/simranbhasin310/Netflix-TV-Shows-Analysis
+
+Performed Exploratory Data Analysis (EDA) on the Netflix dataset to uncover insights into content distribution, ratings, release trends, and the growth of movies and TV shows.
+
+**Key Focus Areas:** Content Trends | Ratings Analysis | Movies vs TV Shows
+
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+
+🔗 **Project Repo:** [Netflix TV Shows Analysis](https://github.com/simranbhasin310/Netflix-TV-Shows-Analysis)
 
 ### 📊 HR Analytics Dashboard
-Interactive Power BI dashboard analyzing employee attrition, workforce demographics, and job satisfaction for HR decision-making.
-🔗 Project Repo: https://github.com/simranbhasin310/HR_Analytics
+
+Developed an interactive Power BI dashboard to analyze employee attrition, workforce demographics, job satisfaction, and HR performance indicators, supporting data-driven HR decisions.
+
+**Key Focus Areas:** Employee Attrition | Workforce Demographics | Job Satisfaction
+
+**Tools:** Power BI, Data Visualization, Data Analysis
+
+🔗 **Project Repo:** [HR Analytics Dashboard](https://github.com/simranbhasin310/HR_Analytics)
 
 ### 📊 Business Sales Performance Analytics
 
