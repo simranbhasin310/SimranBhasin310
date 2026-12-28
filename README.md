@@ -76,7 +76,9 @@ Analyzed 7,043 customer records using Microsoft Excel to identify customer churn
 
 **Key Metrics:** 7,043 Total Customers | 1,869 Churned | 5,174 Active | 26.5% Churn Rate
 
-**Tools:** Microsoft Excel, Excel Formulas, Pivot Tables, Charts & Dashboard
+**Tools:** Microsoft Excel, Pivot Tables, Charts & Dashboard
+
+🔗 **Project Repo:** [FUTURE_DS_02](https://github.com/simranbhasin310/FUTURE_DS_02)
 
 🔗 **Project Repo:** [FUTURE_DS_02](https://github.com/simranbhasin310/FUTURE_DS_02)
 
