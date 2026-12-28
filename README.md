@@ -113,12 +113,12 @@ Analyzed 45,211 bank marketing campaign records using Tableau to evaluate custom
 
 ## 🎯 Current Focus
 
-- Advanced SQL
-- Machine Learning & Model Evaluation
-- Power BI Dashboard Development
-- Business Intelligence
-- Data Storytelling
-- Real-world Analytics Projects
+- Strengthening SQL and Python skills for data analysis.
+- Improving Machine Learning and Model Evaluation techniques.
+- Building interactive dashboards and business intelligence solutions.
+- Working on real-world Data Analytics and Machine Learning projects.
+- Enhancing data storytelling and analytical problem-solving skills.
+- Preparing for Data Analyst and Entry-Level Data Science opportunities.
 
 ## 🌐 Connect With Me
 
