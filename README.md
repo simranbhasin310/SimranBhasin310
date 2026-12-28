@@ -20,9 +20,8 @@ I am a BCA graduate with a strong interest in Data Analytics, Business Intellige
 
 ## Technical Skills
 
-### Programming & Query Languages
-- Python
-- SQL
+### Programming & Query Languages: 
+ • Python, • SQL
 
 ### Python Libraries
 - Pandas
