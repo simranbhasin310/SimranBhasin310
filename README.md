@@ -140,8 +140,6 @@ Analyzed 45,211 bank marketing campaign records using Tableau to evaluate custom
 >
 > — Vincent van Gogh
 
-## ⚡ Fun Fact
+## 🌟 Fun Fact
 
-I enjoy transforming messy datasets into meaningful stories and interactive dashboards that help people make smarter decisions.
-
-⭐️ From Simran Bhasin
+I enjoy turning raw data into meaningful insights and transforming analytical findings into impactful stories. Always curious to learn, explore, and build something new!
