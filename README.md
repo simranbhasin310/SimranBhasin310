@@ -1,15 +1,15 @@
 # Hi there, I'm Simran Bhasin 👋
-### Aspiring Data Analyst & Data Scientist | SQL • Python • Power BI • Excel • ML
+### Aspiring Data Analyst | Data Science & Machine Learning | Open to Work
 
 ## 🚀 About Me
 
-- 🎓 Aspiring Data Analyst & Data Scientist passionate about Data Analytics, Business Intelligence, and Machine Learning
-- 📊 Skilled in SQL, Python, Power BI, and Excel
-- 🤖 Building machine learning models to solve real-world prediction problems
-- 📈 Love transforming raw data into meaningful insights and interactive dashboards
-- 💡 Interested in solving real-world business problems using data-driven solutions
-- 🌱 Currently learning Advanced SQL, Data Visualization, and Machine Learning
-- ⚡ Always exploring new ways to turn data into actionable business insights
+- 🎓 BCA Graduate from IITM University (2022).
+- 📊 Completed professional courses in Data Analytics and AI & Machine Learning (Data Science).
+- 💼 Gained practical experience through Data Analytics and Machine Learning internships.
+- 🐍 Working with Python, SQL, Excel, Tableau, Power BI and Machine Learning.
+- 📈 Experienced in data cleaning, exploratory data analysis, dashboard development and predictive modelling.
+- 💡 Interested in transforming raw data into meaningful insights and solving real-world business problems.
+- 🎯 Currently seeking opportunities as a Data Analyst, Junior Data Analyst or entry-level Data Science professional.
 
 ## 🛠️ Tech Stack
 
