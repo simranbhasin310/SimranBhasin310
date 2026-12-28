@@ -70,6 +70,16 @@ Performed Exploratory Data Analysis (EDA) on a business sales dataset using Pyth
 
 🔗 **Project Repo:** [FUTURE_DS_01](https://github.com/simranbhasin310/FUTURE_DS_01)
 
+### 📉 Customer Churn & Retention Analytics
+
+Analyzed 7,043 customer records using Microsoft Excel to identify customer churn patterns, understand retention drivers, and develop actionable business insights through an interactive dashboard.
+
+**Key Metrics:** 7,043 Total Customers | 1,869 Churned | 5,174 Active | 26.5% Churn Rate
+
+**Tools:** Microsoft Excel, Excel Formulas, Pivot Tables, Charts & Dashboard
+
+🔗 **Project Repo:** [FUTURE_DS_02](https://github.com/simranbhasin310/FUTURE_DS_02)
+
 ## 🎯 Current Focus
 
 - Advanced SQL
