@@ -80,7 +80,15 @@ Analyzed 7,043 customer records using Microsoft Excel to identify customer churn
 
 🔗 **Project Repo:** [FUTURE_DS_02](https://github.com/simranbhasin310/FUTURE_DS_02)
 
-🔗 **Project Repo:** [FUTURE_DS_02](https://github.com/simranbhasin310/FUTURE_DS_02)
+### 📊 Marketing Funnel & Conversion Performance Analysis
+
+Analyzed 45,211 bank marketing campaign records using Tableau to evaluate customer conversion patterns, campaign effectiveness, and marketing funnel performance.
+
+**Key Metrics:** 45,211 Contacts | 5,289 Subscriptions | 11.70% Conversion Rate
+
+**Tools:** Tableau, Data Visualization, Calculated Fields
+
+🔗 **Project Repo:** [FUTURE_DS_03](https://github.com/simranbhasin310/FUTURE_DS_03)
 
 ## 🎯 Current Focus
 
