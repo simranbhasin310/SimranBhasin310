@@ -3,7 +3,7 @@
 
 ## 🚀 About Me
 
-- 🎓 BCA Graduate from IITM University (2022).
+- 🎓 BCA Graduate from Maharishi Dayanand University(2022).
 - 📊 Completed professional courses in Data Analytics and AI & Machine Learning (Data Science).
 - 💼 Gained practical experience through Data Analytics and Machine Learning internships.
 - 🐍 Working with Python, SQL, Excel, Tableau, Power BI and Machine Learning.
