@@ -51,8 +51,17 @@ I am a BCA graduate with a strong interest in Data Analytics, Business Intellige
 ## 📁 Featured Projects
 
 ### 🚢 Titanic Survival Prediction
-Predicting Titanic passenger survival using a complete data science pipeline — EDA, feature engineering, and comparison across three ML models (Logistic Regression, Decision Tree, Random Forest).
-🔗 Project Repo: https://github.com/simranbhasin310/Titanic-survival-prediction
+
+Built a Machine Learning classification model to predict passenger survival using the Titanic dataset. Performed data cleaning, Exploratory Data Analysis (EDA), feature engineering, and compared three ML algorithms.
+
+**Model Performance:**
+- Logistic Regression: 81.01%
+- Decision Tree: 78.21%
+- Random Forest: 82.12% (Best Model)
+
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+
+🔗 **Project Repo:** [Titanic Survival Prediction](https://github.com/simranbhasin310/Titanic-survival-prediction)
 
 ### 🎬 Netflix TV Shows Analysis
 Exploratory Data Analysis on the Netflix TV Shows dataset using Python — uncovering content trends, ratings, and distribution patterns.
