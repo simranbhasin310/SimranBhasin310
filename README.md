@@ -21,14 +21,10 @@ I am a BCA graduate with a strong interest in Data Analytics, Business Intellige
 ## Technical Skills
 
 ### Programming & Query Languages: 
- • Python, • SQL
+ • Python • SQL
 
 ### Python Libraries
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
+ • Pandas • NumPy • Matplotlib •Seaborn •Scikit-learn
 
 ### Data Analytics & Visualization
 - Microsoft Excel
