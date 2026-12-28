@@ -62,6 +62,11 @@ Exploratory Data Analysis on the Netflix TV Shows dataset using Python — uncov
 Interactive Power BI dashboard analyzing employee attrition, workforce demographics, and job satisfaction for HR decision-making.
 🔗 Project Repo: https://github.com/simranbhasin310/HR_Analytics
 
+### 📊 Business Sales Performance Analytics
+Performed Exploratory Data Analysis (EDA) on a business sales dataset using Python to identify sales trends, analyze profitability, and generate actionable business insights.
+**Tools:** Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
+🔗 **Project Repo:** [FUTURE_DS_01](https://github.com/simranbhasin310/FUTURE_DS_01)
+
 ## 🎯 Current Focus
 
 - Advanced SQL
