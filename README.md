@@ -46,6 +46,22 @@ I am a BCA graduate with a strong interest in Data Analytics, Business Intellige
 - Predictive Modelling
 - Business Intelligence
 
+## Internship Experience
+
+### Future Interns
+
+**Data Science & Analytics Intern** | Completed
+- Completed practical assignments focused on data analytics and business insights.
+- Worked with Python, Excel, and Tableau.
+- Applied data cleaning, exploratory data analysis, and data visualization techniques.
+- Developed hands-on experience through real-world analytical projects.
+
+**Machine Learning Intern** | Ongoing
+- Currently undertaking practical machine learning assignments using Python.
+- Working with Scikit-learn for model development and evaluation.
+- Building practical knowledge of data preprocessing, feature engineering, and predictive modelling.
+
+
 ## 📁 Featured Projects
 
 ### 🚢 Titanic Survival Prediction
