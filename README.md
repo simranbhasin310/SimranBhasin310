@@ -71,8 +71,17 @@ Developed an interactive Power BI dashboard to analyze employee attrition, workf
 
 **Tools:** Power BI, Data Visualization, Data Analysis
 
-
 🔗 **Project Repo:** [HR Analytics Dashboard](https://github.com/simranbhasin310/HR_Analytics)
+
+### 📉 Customer Churn & Retention Analytics
+
+Analyzed 7,043 customer records using Microsoft Excel to identify customer churn patterns, understand retention drivers, and develop actionable business insights through an interactive dashboard.
+
+**Key Metrics:** 7,043 Total Customers | 1,869 Churned | 5,174 Active | 26.5% Churn Rate
+
+**Tools:** Microsoft Excel, Pivot Tables, Charts & Dashboard
+
+🔗 **Project Repo:** [FUTURE_DS_02](https://github.com/simranbhasin310/FUTURE_DS_02)
 
 ### 🎬 Netflix TV Shows Analysis
 
@@ -84,7 +93,6 @@ Performed Exploratory Data Analysis (EDA) on the Netflix dataset to uncover insi
 
 🔗 **Project Repo:** [Netflix TV Shows Analysis](https://github.com/simranbhasin310/Netflix-TV-Shows-Analysis)
 
-
 ### 📊 Business Sales Performance Analytics
 
 Performed Exploratory Data Analysis (EDA) on a business sales dataset using Python to identify sales trends, analyze profitability, and generate actionable business insights.
@@ -92,16 +100,6 @@ Performed Exploratory Data Analysis (EDA) on a business sales dataset using Pyth
 **Tools:** Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
 
 🔗 **Project Repo:** [FUTURE_DS_01](https://github.com/simranbhasin310/FUTURE_DS_01)
-
-### 📉 Customer Churn & Retention Analytics
-
-Analyzed 7,043 customer records using Microsoft Excel to identify customer churn patterns, understand retention drivers, and develop actionable business insights through an interactive dashboard.
-
-**Key Metrics:** 7,043 Total Customers | 1,869 Churned | 5,174 Active | 26.5% Churn Rate
-
-**Tools:** Microsoft Excel, Pivot Tables, Charts & Dashboard
-
-🔗 **Project Repo:** [FUTURE_DS_02](https://github.com/simranbhasin310/FUTURE_DS_02)
 
 ### 📊 Marketing Funnel & Conversion Performance Analysis
 
