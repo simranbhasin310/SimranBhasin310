@@ -42,10 +42,10 @@ I am a BCA graduate with a strong interest in Data Analytics, Business Intellige
 - Applied data cleaning, exploratory data analysis, and data visualization techniques.
 - Developed hands-on experience through real-world analytical projects.
 
-**Machine Learning Intern** | Ongoing
-- Currently undertaking practical machine learning assignments using Python.
-- Working with Scikit-learn for model development and evaluation.
-- Building practical knowledge of data preprocessing, feature engineering, and predictive modelling.
+**Machine Learning Intern** | Completed
+- Completed practical machine learning assignments using Python.
+- Used Scikit-learn for model development and evaluation.
+- Applied data preprocessing, feature engineering, and predictive modelling techniques.
 
 
 ## 📁 Featured Projects
